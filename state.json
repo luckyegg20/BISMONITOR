@@ -148,10 +148,9 @@
   "complaint_ids": [
    "1742990",
    "1742498",
-   "1741507",
-   "1740709"
+   "1741507"
   ],
-  "complaints": 4,
+  "complaints": 3,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -205,6 +204,7 @@
  },
  "1|460|2 avenue": {
   "complaint_ids": [
+   "1743517",
    "1743424",
    "1743251",
    "1742748",
@@ -214,17 +214,15 @@
    "1742412",
    "1742293"
   ],
-  "complaints": 8,
+  "complaints": 9,
   "dob_violations": 0,
   "ecb_violations": 0
  },
  "1|470|2 avenue": {
   "complaint_ids": [
-   "1743321",
-   "1740778",
-   "1740779"
+   "1743321"
   ],
-  "complaints": 3,
+  "complaints": 1,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -324,7 +322,7 @@
   "complaint_ids": [],
   "complaints": 0,
   "dob_violations": 0,
-  "ecb_violations": 2
+  "ecb_violations": 0
  },
  "1|540|east 20th street": {
   "complaint_ids": [
@@ -400,12 +398,10 @@
  },
  "1|6|peter cooper road": {
   "complaint_ids": [
-   "1742194",
    "1742195",
-   "1740771",
-   "1740770"
+   "1742194"
   ],
-  "complaints": 4,
+  "complaints": 2,
   "dob_violations": 0,
   "ecb_violations": 0
  },
