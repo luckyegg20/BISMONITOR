@@ -220,9 +220,10 @@
  },
  "1|470|2 avenue": {
   "complaint_ids": [
+   "1743756",
    "1743321"
   ],
-  "complaints": 1,
+  "complaints": 2,
   "dob_violations": 0,
   "ecb_violations": 0
  },
