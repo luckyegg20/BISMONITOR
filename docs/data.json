@@ -1,5 +1,5 @@
 {
- "checked_at": "Dec 06, 2026 at 09:03 PM EST",
+ "checked_at": "Dec 07, 2026 at 08:00 AM EST",
  "source": "opendata",
  "sections": [
   "complaints",
@@ -28,16 +28,17 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 18,
-     "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083700&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
-    },
-    "ecb_violations": {
      "open": null,
      "total": null,
+     "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083700&allinquirytype=BXS4OCV3&stypeocv3=V",
+     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
+    },
+    "ecb_violations": {
+     "open": 0,
+     "total": 10,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083700",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
+     "error": null,
+     "records": []
     }
    }
   },
@@ -60,7 +61,7 @@
      "open": null,
      "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083699&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
+     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
     },
     "ecb_violations": {
      "open": 0,
@@ -80,24 +81,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 9,
-     "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082862",
-     "error": null,
-     "records": []
-    },
-    "dob_violations": {
      "open": null,
      "total": null,
+     "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082862",
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select=complaint_nu"
+    },
+    "dob_violations": {
+     "open": 0,
+     "total": 35,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082862&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
+     "error": null
     },
     "ecb_violations": {
      "open": null,
      "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082862",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -117,10 +116,10 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 79,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082768&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
     },
     "ecb_violations": {
      "open": 0,
@@ -153,11 +152,10 @@
      "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 5,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082769",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -263,10 +261,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 12,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082726",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
+     "error": null
     }
    }
   },
@@ -286,10 +284,10 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 6,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082644&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
     },
     "ecb_violations": {
      "open": null,
@@ -321,10 +319,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 7,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083696",
-     "error": null,
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
      "records": []
     }
    }
@@ -354,8 +352,7 @@
      "open": 0,
      "total": 8,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083697",
-     "error": null,
-     "records": []
+     "error": null
     }
    }
   },
@@ -375,17 +372,16 @@
      "records": []
     },
     "dob_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 20,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083694&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
+     "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 8,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083694",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -435,10 +431,10 @@
      "records": []
     },
     "dob_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 15,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082850&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
+     "error": null
     },
     "ecb_violations": {
      "open": 0,
@@ -504,8 +500,7 @@
      "open": 0,
      "total": 22,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082869",
-     "error": null,
-     "records": []
+     "error": null
     }
    }
   },
@@ -555,17 +550,16 @@
      "records": []
     },
     "dob_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 10,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082870&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
+     "error": null
     },
     "ecb_violations": {
      "open": null,
      "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082870",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -585,10 +579,10 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 21,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083689&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
     },
     "ecb_violations": {
      "open": 0,
@@ -640,10 +634,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 3,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083693",
-     "error": null,
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
      "records": []
     }
    }
@@ -664,10 +658,10 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 32,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083688&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
     },
     "ecb_violations": {
      "open": 0,
@@ -703,8 +697,7 @@
      "open": 0,
      "total": 5,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083687",
-     "error": null,
-     "records": []
+     "error": null
     }
    }
   },
@@ -754,16 +747,17 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 36,
-     "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082858&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
-    },
-    "ecb_violations": {
      "open": null,
      "total": null,
+     "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082858&allinquirytype=BXS4OCV3&stypeocv3=V",
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
+    },
+    "ecb_violations": {
+     "open": 0,
+     "total": 3,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082858",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
+     "error": null,
+     "records": []
     }
    }
   },
@@ -789,10 +783,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 2,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082852",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
+     "error": null,
      "records": []
     }
    }
@@ -819,10 +813,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 21,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082853",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
+     "error": null,
      "records": []
     }
    }
@@ -906,14 +900,13 @@
      "open": null,
      "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083679&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
+     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
     },
     "ecb_violations": {
      "open": 0,
      "total": 8,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083679",
-     "error": null,
-     "records": []
+     "error": null
     }
    }
   },
@@ -933,10 +926,10 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 17,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083681&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
     },
     "ecb_violations": {
      "open": null,
@@ -1053,17 +1046,16 @@
      "records": []
     },
     "dob_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 90,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082875&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
+     "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 38,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082875",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -1076,11 +1068,10 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 24,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082880",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select=complaint_nu"
     },
     "dob_violations": {
      "open": 0,
@@ -1119,10 +1110,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 3,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082879",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
+     "error": null,
      "records": []
     }
    }
@@ -1149,10 +1140,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 2,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082877",
-     "error": null,
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
      "records": []
     }
    }
@@ -1179,10 +1170,10 @@
      "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 10,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083682",
-     "error": null,
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
      "records": []
     }
    }
@@ -1203,17 +1194,16 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 20,
-     "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083686&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
-    },
-    "ecb_violations": {
      "open": null,
      "total": null,
+     "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083686&allinquirytype=BXS4OCV3&stypeocv3=V",
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
+    },
+    "ecb_violations": {
+     "open": 0,
+     "total": 5,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083686",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
-     "records": []
+     "error": null
     }
    }
   },
@@ -1269,10 +1259,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 4,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083691",
-     "error": null
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -1328,10 +1318,11 @@
      "error": null
     },
     "ecb_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 7,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082884",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
+     "error": null,
+     "records": []
     }
    }
   },
@@ -1387,11 +1378,10 @@
      "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
     },
     "ecb_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 1,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082859",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
-     "records": []
+     "error": null
     }
    }
   },
@@ -1450,8 +1440,7 @@
      "open": 0,
      "total": 0,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082862",
-     "error": null,
-     "records": []
+     "error": null
     }
    }
   },
@@ -1477,10 +1466,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 13,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083692",
-     "error": null
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -1500,54 +1489,16 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 17,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083695&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
     },
     "ecb_violations": {
-     "open": 2,
-     "total": 8,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083695",
-     "error": null,
-     "records": [
-      {
-       "num": "39556923P",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1083695&ecbin=39556923P",
-       "date": "2026-07-22",
-       "status": "ACTIVE",
-       "severity": "CLASS - 2",
-       "imposed": 10000.0,
-       "paid": 0.0,
-       "balance": 10000.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "DEFAULT",
-       "hearing_date": "2026-10-01",
-       "flags": [
-        "OPEN",
-        "BALANCE OVERDUE"
-       ]
-      },
-      {
-       "num": "39556922N",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1083695&ecbin=39556922N",
-       "date": "2026-07-22",
-       "status": "ACTIVE",
-       "severity": "CLASS - 2",
-       "imposed": 625.0,
-       "paid": 0.0,
-       "balance": 625.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "IN VIOLATION",
-       "hearing_date": "2026-10-01",
-       "flags": [
-        "OPEN",
-        "BALANCE OVERDUE"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -1653,11 +1604,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 21,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082874",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -1713,11 +1663,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 15,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082866",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -1737,17 +1686,16 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 69,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082867&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
     },
     "ecb_violations": {
      "open": 0,
      "total": 10,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082867",
-     "error": null,
-     "records": []
+     "error": null
     }
    }
   },
@@ -1790,17 +1738,16 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 35,
-     "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1087485",
-     "error": null,
-     "records": []
-    },
-    "dob_violations": {
      "open": null,
      "total": null,
+     "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1087485",
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select=complaint_nu"
+    },
+    "dob_violations": {
+     "open": 0,
+     "total": 96,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1087485&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
+     "error": null
     },
     "ecb_violations": {
      "open": 5,
@@ -1933,16 +1880,16 @@
      "records": []
     },
     "dob_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 151,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082729&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
+     "error": null
     },
     "ecb_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 19,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082729",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
+     "error": null,
      "records": []
     }
    }
@@ -1969,11 +1916,10 @@
      "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 6,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082730",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -1999,10 +1945,11 @@
      "error": null
     },
     "ecb_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 9,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082731",
-     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
+     "error": null,
+     "records": []
     }
    }
   },
@@ -2028,10 +1975,11 @@
      "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 7,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082732",
-     "error": null
+     "error": "Open Data request failed: 6bgk-3dad (500 Server Error: Server Error for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29+as+n&%",
+     "records": []
     }
    }
   },
@@ -2111,16 +2059,16 @@
      "records": []
     },
     "dob_violations": {
-     "open": null,
-     "total": null,
+     "open": 0,
+     "total": 8,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082735&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
+     "error": null
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 6,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082735",
-     "error": null,
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
      "records": []
     }
    }
@@ -2144,13 +2092,13 @@
      "open": null,
      "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082736&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": "Open Data request failed: sjhj-bc8q (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/sjhj-bc8q.json?%24select=count%281%29"
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 17,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082736",
-     "error": null,
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29",
      "records": [
       {
        "num": "39523093Y",
@@ -2189,52 +2137,16 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 74,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=4433860&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
     },
     "ecb_violations": {
-     "open": 1,
-     "total": 91,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=4433860",
-     "error": null,
-     "records": [
-      {
-       "num": "35365100R",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=4433860&ecbin=35365100R",
-       "date": "2018-10-04",
-       "status": "RESOLVE",
-       "severity": "CLASS - 1",
-       "imposed": 3125.0,
-       "paid": 0.0,
-       "balance": 3125.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "IN VIOLATION",
-       "hearing_date": "2019-02-12",
-       "flags": [
-        "BALANCE OVERDUE"
-       ]
-      },
-      {
-       "num": "39173626K",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=4433860&ecbin=39173626K",
-       "date": "2026-01-13",
-       "status": "ACTIVE",
-       "severity": "CLASS - 3",
-       "imposed": 200.0,
-       "paid": 200.0,
-       "balance": 0.0,
-       "balance_known": true,
-       "overdue": false,
-       "hearing_status": "IN VIOLATION",
-       "hearing_date": "2026-06-09",
-       "flags": [
-        "OPEN"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select=count%281%29"
     }
    }
   },
@@ -2254,17 +2166,16 @@
      "records": []
     },
     "dob_violations": {
-     "open": 0,
-     "total": 83,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=4433858&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select=count%281%29"
     },
     "ecb_violations": {
      "open": 0,
      "total": 88,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=4433858",
-     "error": null,
-     "records": []
+     "error": null
     }
    }
   },
@@ -2293,26 +2204,7 @@
      "open": 0,
      "total": 114,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=4433859",
-     "error": null,
-     "records": [
-      {
-       "num": "37010785Z",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=4433859&ecbin=37010785Z",
-       "date": "2018-05-18",
-       "status": "RESOLVE",
-       "severity": "CLASS - 2",
-       "imposed": 1250.0,
-       "paid": 0.0,
-       "balance": 1250.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "IN VIOLATION",
-       "hearing_date": "2018-10-17",
-       "flags": [
-        "BALANCE OVERDUE"
-       ]
-      }
-     ]
+     "error": null
     }
    }
   },
@@ -2341,7 +2233,27 @@
      "open": 1,
      "total": 8,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=4075227",
-     "error": null
+     "error": null,
+     "records": [
+      {
+       "num": "39199955R",
+       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=4075227&ecbin=39199955R",
+       "date": "2026-08-10",
+       "status": "ACTIVE",
+       "severity": "CLASS - 2",
+       "imposed": 655.0,
+       "paid": 0.0,
+       "balance": 655.0,
+       "balance_known": true,
+       "overdue": true,
+       "hearing_status": "DEFAULT",
+       "hearing_date": "2026-10-20",
+       "flags": [
+        "OPEN",
+        "BALANCE OVERDUE"
+       ]
+      }
+     ]
     }
    }
   }
@@ -81878,6 +81790,356 @@
     "4|104-40|queens boulevard": {
      "complaints": 0,
      "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "4|104-60|queens boulevard": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "4|104-70|queens boulevard": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 1
+    }
+   }
+  },
+  {
+   "t": "2026-12-07T14:06:10+00:00",
+   "counts": {
+    "1|601|east 20th street": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": 0
+    },
+    "1|8|peter cooper road": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": 0
+    },
+    "1|541|east 20th street": {
+     "complaints": null,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|10|stuyvesant oval": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": 0
+    },
+    "1|4|stuyvesant oval": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|655|east 14th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|625|east 14th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 1
+    },
+    "1|645|east 14th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|271|avenue c": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|531|east 20th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|6|peter cooper road": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|5|peter cooper road": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|281|avenue c": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|309|avenue c": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|277|avenue c": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|272|first avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|300|first avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|280|first avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|511|east 20th street": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": 0
+    },
+    "1|4|peter cooper road": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|441|east 20th street": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": 0
+    },
+    "1|2|peter cooper road": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|16|stuyvesant oval": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|20|stuyvesant oval": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": 0
+    },
+    "1|620|east 20th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|628|east 20th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|315|avenue c": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|431|east 20th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|350|first avenue": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": 0
+    },
+    "1|360|first avenue": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|370|first avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|5|stuyvesant oval": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|1|stuyvesant oval": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|240|east 14th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|455|east 14th street": {
+     "complaints": null,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|445|east 14th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|270|first avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|390|first avenue": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|420|east 23rd street": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": 0
+    },
+    "1|440|east 23rd street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|3|peter cooper road": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|515|east 14th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|545|east 14th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|525|east 14th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|520|east 20th street": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": 0
+    },
+    "1|526|east 20th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|540|east 20th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|510|east 23rd street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|530|east 23rd street": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|7|peter cooper road": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 1
+    },
+    "1|11|stuyvesant oval": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|19|stuyvesant oval": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|400|east 20th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|440|east 20th street": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|450|east 20th street": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": 0
+    },
+    "1|310|first avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|8|spruce street": {
+     "complaints": null,
+     "dob_violations": 0,
+     "ecb_violations": 5
+    },
+    "1|460|2 avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|470|2 avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|480|2 avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|484|2 avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|490|2 avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|500|2 avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": 0
+    },
+    "1|510|2 avenue": {
+     "complaints": 0,
+     "dob_violations": 0,
+     "ecb_violations": null
+    },
+    "1|520|2 avenue": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "4|104-20|queens boulevard": {
+     "complaints": 0,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "4|104-40|queens boulevard": {
+     "complaints": 0,
+     "dob_violations": null,
      "ecb_violations": 0
     },
     "4|104-60|queens boulevard": {
