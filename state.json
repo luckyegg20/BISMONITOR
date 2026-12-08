@@ -13,10 +13,9 @@
  },
  "1|16|stuyvesant oval": {
   "complaint_ids": [
-   "1742029",
-   "1741222"
+   "1742029"
   ],
-  "complaints": 2,
+  "complaints": 1,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -107,8 +106,10 @@
   "ecb_violations": 0
  },
  "1|315|avenue c": {
-  "complaint_ids": [],
-  "complaints": 0,
+  "complaint_ids": [
+   "1742517"
+  ],
+  "complaints": 1,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -143,8 +144,12 @@
   "ecb_violations": 0
  },
  "1|400|east 20th street": {
-  "complaint_ids": [],
-  "complaints": 0,
+  "complaint_ids": [
+   "1742990",
+   "1742498",
+   "1741507"
+  ],
+  "complaints": 3,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -392,8 +397,11 @@
   "ecb_violations": 0
  },
  "1|6|peter cooper road": {
-  "complaint_ids": [],
-  "complaints": 0,
+  "complaint_ids": [
+   "1742194",
+   "1742195"
+  ],
+  "complaints": 2,
   "dob_violations": 0,
   "ecb_violations": 0
  },
