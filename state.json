@@ -203,6 +203,7 @@
  },
  "1|460|2 avenue": {
   "complaint_ids": [
+   "1744195",
    "1743517",
    "1743424",
    "1743251",
@@ -213,7 +214,7 @@
    "1742412",
    "1742293"
   ],
-  "complaints": 9,
+  "complaints": 10,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -398,8 +399,8 @@
  },
  "1|6|peter cooper road": {
   "complaint_ids": [
-   "1742195",
-   "1742194"
+   "1742194",
+   "1742195"
   ],
   "complaints": 2,
   "dob_violations": 0,
