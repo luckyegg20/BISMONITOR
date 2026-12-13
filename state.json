@@ -283,10 +283,11 @@
  },
  "1|515|east 14th street": {
   "complaint_ids": [
+   "1744505",
    "1744352",
    "1742204"
   ],
-  "complaints": 2,
+  "complaints": 3,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -396,8 +397,8 @@
  },
  "1|6|peter cooper road": {
   "complaint_ids": [
-   "1742195",
-   "1742194"
+   "1742194",
+   "1742195"
   ],
   "complaints": 2,
   "dob_violations": 0,
