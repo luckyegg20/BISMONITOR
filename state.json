@@ -12,10 +12,8 @@
   "ecb_violations": 0
  },
  "1|16|stuyvesant oval": {
-  "complaint_ids": [
-   "1742029"
-  ],
-  "complaints": 1,
+  "complaint_ids": [],
+  "complaints": 0,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -283,11 +281,12 @@
  },
  "1|515|east 14th street": {
   "complaint_ids": [
+   "1744719",
    "1744505",
    "1744352",
    "1742204"
   ],
-  "complaints": 3,
+  "complaints": 4,
   "dob_violations": 0,
   "ecb_violations": 0
  },
