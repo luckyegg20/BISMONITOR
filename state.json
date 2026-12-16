@@ -141,10 +141,11 @@
  },
  "1|400|east 20th street": {
   "complaint_ids": [
+   "1744797",
    "1742990",
    "1742498"
   ],
-  "complaints": 2,
+  "complaints": 3,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -394,8 +395,8 @@
  },
  "1|6|peter cooper road": {
   "complaint_ids": [
-   "1742195",
-   "1742194"
+   "1742194",
+   "1742195"
   ],
   "complaints": 2,
   "dob_violations": 0,
