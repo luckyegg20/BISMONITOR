@@ -210,10 +210,9 @@
    "1742702",
    "1742631",
    "1742522",
-   "1742412",
-   "1742293"
+   "1742412"
   ],
-  "complaints": 11,
+  "complaints": 10,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -284,10 +283,9 @@
   "complaint_ids": [
    "1744719",
    "1744505",
-   "1744352",
-   "1742204"
+   "1744352"
   ],
-  "complaints": 4,
+  "complaints": 3,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -394,11 +392,8 @@
   "ecb_violations": 0
  },
  "1|6|peter cooper road": {
-  "complaint_ids": [
-   "1742195",
-   "1742194"
-  ],
-  "complaints": 2,
+  "complaint_ids": [],
+  "complaints": 0,
   "dob_violations": 0,
   "ecb_violations": 0
  },
