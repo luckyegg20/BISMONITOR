@@ -141,11 +141,12 @@
  },
  "1|400|east 20th street": {
   "complaint_ids": [
+   "1745108",
    "1744797",
    "1742990",
    "1742498"
   ],
-  "complaints": 3,
+  "complaints": 4,
   "dob_violations": 0,
   "ecb_violations": 0
  },
