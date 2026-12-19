@@ -1,5 +1,5 @@
 {
- "checked_at": "Dec 19, 2026 at 11:56 AM EST",
+ "checked_at": "Dec 19, 2026 at 05:57 PM EST",
  "source": "opendata",
  "sections": [
   "complaints",
@@ -21,24 +21,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 28,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083700",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 18,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083700&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 10,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083700",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -51,24 +49,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 22,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083699",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 26,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083699&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 11,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083699",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -81,24 +77,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 34,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082862",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 35,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082862&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 0,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082862",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -111,24 +105,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 18,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082768",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 79,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082768&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 9,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082768",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -141,24 +133,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 21,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082769",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 48,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082769&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 5,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082769",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -171,24 +161,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 35,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082766",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 131,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082766&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 19,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082766",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -201,42 +189,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 18,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082771",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 85,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082771&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 1,
-     "total": 4,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082771",
-     "error": null,
-     "records": [
-      {
-       "num": "39206408K",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1082771&ecbin=39206408K",
-       "date": "2026-10-01",
-       "status": "ACTIVE",
-       "severity": "CLASS - 2",
-       "imposed": 310.0,
-       "paid": 310.0,
-       "balance": 0.0,
-       "balance_known": true,
-       "overdue": false,
-       "hearing_status": "STIPULATION/IN-VIO",
-       "hearing_date": "2026-12-10",
-       "flags": [
-        "OPEN"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -249,24 +217,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 26,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082726",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 66,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082726&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 12,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082726",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -279,24 +245,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 11,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082644",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 6,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082644&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 2,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082644",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -309,24 +273,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 33,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083696",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 11,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083696&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 7,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083696",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -339,24 +301,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 16,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083697",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 26,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083697&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 8,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083697",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -369,24 +329,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 20,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083694",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 20,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083694&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 8,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083694",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -399,24 +357,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 29,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082849",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 65,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082849&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 6,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082849",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -429,24 +385,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 10,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082850",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 15,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082850&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 0,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082850",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -459,24 +413,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 30,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082848",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 22,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082848&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 6,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082848",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -489,24 +441,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 74,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082869",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 127,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082869&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 22,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082869",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -519,24 +469,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 13,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082871",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 17,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082871&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 1,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082871",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -549,24 +497,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 11,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082870",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 10,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082870&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 3,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082870",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -579,43 +525,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 28,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083689",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 21,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083689&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 11,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083689",
-     "error": null,
-     "records": [
-      {
-       "num": "39549910K",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1083689&ecbin=39549910K",
-       "date": "2026-01-21",
-       "status": "RESOLVE",
-       "severity": "CLASS - 1",
-       "imposed": 10030.0,
-       "paid": 0.0,
-       "balance": 10030.0,
-       "balance_known": true,
-       "overdue": false,
-       "hearing_status": "DEFAULT",
-       "hearing_date": "2027-03-18",
-       "flags": [
-        "HEARING PENDING",
-        "BALANCE DUE"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -628,24 +553,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 15,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083693",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 23,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083693&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 3,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083693",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -658,24 +581,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 30,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083688",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 32,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083688&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 10,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083688",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -688,24 +609,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 7,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083687",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 17,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083687&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 5,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083687",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -718,24 +637,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 22,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082857",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 15,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082857&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 17,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082857",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -748,24 +665,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 14,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082858",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 36,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082858&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 3,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082858",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -778,24 +693,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 22,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082852",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 35,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082852&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 2,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082852",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -808,24 +721,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 26,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082853",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 47,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082853&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 21,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082853",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -838,32 +749,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 1,
-     "total": 29,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082851",
-     "error": null,
-     "records": [
-      {
-       "num": "1742517",
-       "date": "2026-11-19",
-       "category": "15",
-       "bis_status": "CLOSED",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1742517"
-      }
-     ]
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 73,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082851&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 7,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082851",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -876,32 +777,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 1,
-     "total": 14,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083684",
-     "error": null,
-     "records": [
-      {
-       "num": "1744229",
-       "date": "2026-12-09",
-       "category": "23",
-       "bis_status": "CLOSED",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1744229"
-      }
-     ]
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 26,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083684&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 9,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083684",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -914,24 +805,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 19,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083679",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 30,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083679&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 8,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083679",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -944,24 +833,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 75,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083681",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 17,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083681&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 12,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083681",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -974,24 +861,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 15,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083685",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 29,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083685&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 8,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083685",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1004,24 +889,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 23,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082882",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 61,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082882&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 4,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082882",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1034,24 +917,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 21,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082881",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 33,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082881&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 1,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082881",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1064,24 +945,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 80,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082875",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 90,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082875&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 38,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082875",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1094,24 +973,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 51,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082880",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 99,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082880&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 10,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082880",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1124,24 +1001,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 10,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082879",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 39,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082879&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 3,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082879",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1154,24 +1029,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 7,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082877",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 18,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082877&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 2,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082877",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1184,24 +1057,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 19,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083682",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 26,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083682&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 10,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083682",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1214,24 +1085,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 17,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083686",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 20,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083686&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 5,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083686",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1244,24 +1113,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 16,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083690",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 20,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083690&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 7,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083690",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1274,24 +1141,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 11,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083691",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 22,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083691&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 4,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083691",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1304,46 +1169,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 3,
-     "total": 32,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082883",
-     "error": null,
-     "records": [
-      {
-       "num": "1744719",
-       "date": "2026-12-14",
-       "category": "23",
-       "bis_status": "CLOSED",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1744719"
-      },
-      {
-       "num": "1744505",
-       "date": "2026-12-11",
-       "category": "23",
-       "bis_status": "CLOSED",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1744505"
-      },
-      {
-       "num": "1744352",
-       "date": "2026-12-10",
-       "category": "23",
-       "bis_status": "CLOSED",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1744352"
-      }
-     ]
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 41,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082883&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 5,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082883",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1356,24 +1197,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 19,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082884",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 38,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082884&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 7,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082884",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1386,24 +1225,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 16,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082885",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 68,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082885&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 4,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082885",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1416,24 +1253,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 28,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082859",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 32,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082859&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 1,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082859",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1446,24 +1281,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 27,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082860",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 42,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082860&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 1,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082860",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1476,24 +1309,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 34,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082862",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 35,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082862&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 0,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082862",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1506,43 +1337,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 28,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083692",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 25,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083692&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 13,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083692",
-     "error": null,
-     "records": [
-      {
-       "num": "39556009N",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1083692&ecbin=39556009N",
-       "date": "2026-06-30",
-       "status": "RESOLVE",
-       "severity": "CLASS - 2",
-       "imposed": 1280.0,
-       "paid": 0.0,
-       "balance": 1280.0,
-       "balance_known": true,
-       "overdue": false,
-       "hearing_status": "DEFAULT",
-       "hearing_date": "2027-07-15",
-       "flags": [
-        "HEARING PENDING",
-        "BALANCE DUE"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1555,61 +1365,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 20,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083695",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 17,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083695&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 2,
-     "total": 8,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083695",
-     "error": null,
-     "records": [
-      {
-       "num": "39556923P",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1083695&ecbin=39556923P",
-       "date": "2026-07-22",
-       "status": "ACTIVE",
-       "severity": "CLASS - 2",
-       "imposed": 10000.0,
-       "paid": 0.0,
-       "balance": 10000.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "DEFAULT",
-       "hearing_date": "2026-10-01",
-       "flags": [
-        "OPEN",
-        "BALANCE OVERDUE"
-       ]
-      },
-      {
-       "num": "39556922N",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1083695&ecbin=39556922N",
-       "date": "2026-07-22",
-       "status": "ACTIVE",
-       "severity": "CLASS - 2",
-       "imposed": 625.0,
-       "paid": 0.0,
-       "balance": 625.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "IN VIOLATION",
-       "hearing_date": "2026-10-01",
-       "flags": [
-        "OPEN",
-        "BALANCE OVERDUE"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1622,44 +1393,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 25,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1083698",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 26,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1083698&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 1,
-     "total": 7,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1083698",
-     "error": null,
-     "records": [
-      {
-       "num": "39198254J",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1083698&ecbin=39198254J",
-       "date": "2026-07-29",
-       "status": "ACTIVE",
-       "severity": "CLASS - 1",
-       "imposed": 10000.0,
-       "paid": 0.0,
-       "balance": 10000.0,
-       "balance_known": true,
-       "overdue": false,
-       "hearing_status": "PENDING",
-       "hearing_date": "2027-05-05",
-       "flags": [
-        "OPEN",
-        "HEARING PENDING",
-        "BALANCE DUE"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1672,24 +1421,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 37,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082868",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 97,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082868&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 33,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082868",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1702,24 +1449,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 29,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082874",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 35,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082874&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 21,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082874",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1732,53 +1477,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 4,
-     "total": 50,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082865",
-     "error": null,
-     "records": [
-      {
-       "num": "1745108",
-       "date": "2026-12-17",
-       "category": "31",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1745108"
-      },
-      {
-       "num": "1744797",
-       "date": "2026-12-15",
-       "category": "31",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1744797"
-      },
-      {
-       "num": "1742990",
-       "date": "2026-11-24",
-       "category": "31",
-       "bis_status": "CLOSED",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1742990"
-      },
-      {
-       "num": "1742498",
-       "date": "2026-11-19",
-       "category": "71",
-       "bis_status": "CLOSED",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1742498"
-      }
-     ]
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 45,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082865&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 16,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082865",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1791,24 +1505,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 26,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082866",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 29,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082866&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 15,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082866",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1821,24 +1533,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 28,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082867",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 69,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082867&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 10,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082867",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1851,24 +1561,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 24,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082863",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 18,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082863&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 3,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082863",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -1881,127 +1589,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 108,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1087485",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 96,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1087485&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 2,
-     "total": 131,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1087485",
-     "error": null,
-     "records": [
-      {
-       "num": "34799776Z",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1087485&ecbin=34799776Z",
-       "date": "2009-08-24",
-       "status": "RESOLVE",
-       "severity": "CLASS - 2",
-       "imposed": 800.0,
-       "paid": 0.0,
-       "balance": 800.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "IN VIOLATION",
-       "hearing_date": "2009-10-15",
-       "flags": [
-        "BALANCE OVERDUE"
-       ]
-      },
-      {
-       "num": "35732020Z",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1087485&ecbin=35732020Z",
-       "date": "2026-06-03",
-       "status": "ACTIVE",
-       "severity": "CLASS - 2",
-       "imposed": 1250.0,
-       "paid": 0.0,
-       "balance": 0.0,
-       "balance_known": true,
-       "overdue": false,
-       "hearing_status": "POP/IN-VIO",
-       "hearing_date": "2026-07-15",
-       "flags": [
-        "OPEN"
-       ]
-      },
-      {
-       "num": "35732021K",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1087485&ecbin=35732021K",
-       "date": "2026-06-03",
-       "status": "ACTIVE",
-       "severity": "CLASS - 2",
-       "imposed": 1250.0,
-       "paid": 0.0,
-       "balance": 0.0,
-       "balance_known": true,
-       "overdue": false,
-       "hearing_status": "POP/IN-VIO",
-       "hearing_date": "2026-07-15",
-       "flags": [
-        "OPEN"
-       ]
-      },
-      {
-       "num": "39194632J",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1087485&ecbin=39194632J",
-       "date": "2026-07-02",
-       "status": "RESOLVE",
-       "severity": "CLASS - 1",
-       "imposed": 3125.0,
-       "paid": 0.0,
-       "balance": 3125.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "DEFAULT",
-       "hearing_date": "2026-09-10",
-       "flags": [
-        "BALANCE OVERDUE"
-       ]
-      },
-      {
-       "num": "39197802R",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1087485&ecbin=39197802R",
-       "date": "2026-07-27",
-       "status": "RESOLVE",
-       "severity": "CLASS - 1",
-       "imposed": 3125.0,
-       "paid": 0.0,
-       "balance": 3125.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "DEFAULT",
-       "hearing_date": "2026-10-01",
-       "flags": [
-        "BALANCE OVERDUE"
-       ]
-      },
-      {
-       "num": "39202923R",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1087485&ecbin=39202923R",
-       "date": "2026-09-02",
-       "status": "RESOLVE",
-       "severity": "CLASS - 1",
-       "imposed": 3155.0,
-       "paid": 0.0,
-       "balance": 3155.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "DEFAULT",
-       "hearing_date": "2026-11-12",
-       "flags": [
-        "BALANCE OVERDUE"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2014,88 +1617,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 9,
-     "total": 627,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082729",
-     "error": null,
-     "records": [
-      {
-       "num": "1744324",
-       "date": "2026-12-10",
-       "category": "53",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1744324"
-      },
-      {
-       "num": "1744195",
-       "date": "2026-12-08",
-       "category": "53",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1744195"
-      },
-      {
-       "num": "1743517",
-       "date": "2026-12-01",
-       "category": "53",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1743517"
-      },
-      {
-       "num": "1743424",
-       "date": "2026-11-30",
-       "category": "53",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1743424"
-      },
-      {
-       "num": "1743251",
-       "date": "2026-11-28",
-       "category": "53",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1743251"
-      },
-      {
-       "num": "1742748",
-       "date": "2026-11-22",
-       "category": "53",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1742748"
-      },
-      {
-       "num": "1742702",
-       "date": "2026-11-21",
-       "category": "53",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1742702"
-      },
-      {
-       "num": "1742631",
-       "date": "2026-11-20",
-       "category": "53",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1742631"
-      },
-      {
-       "num": "1742522",
-       "date": "2026-11-19",
-       "category": "53",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1742522"
-      }
-     ]
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 151,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082729&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 19,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082729",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2108,39 +1645,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 2,
-     "total": 33,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082730",
-     "error": null,
-     "records": [
-      {
-       "num": "1743756",
-       "date": "2026-12-04",
-       "category": "04",
-       "bis_status": "ACTIVE",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1743756"
-      },
-      {
-       "num": "1743321",
-       "date": "2026-11-30",
-       "category": "58",
-       "bis_status": "CLOSED",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/OverviewForComplaintServlet?requestid=1&complaintno=1743321"
-      }
-     ]
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 4,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082730&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 6,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082730",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2153,24 +1673,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 17,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082731",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 5,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082731&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 9,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082731",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2183,24 +1701,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 13,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082732",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 0,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082732&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 7,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082732",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2213,24 +1729,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 13,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082733",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 1,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082733&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 4,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082733",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2243,24 +1757,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 13,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082734",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 95,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082734&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 7,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082734",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2273,24 +1785,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 15,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082735",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 8,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082735&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 6,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082735",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2303,42 +1813,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 27,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=1082736",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 9,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=1082736&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 17,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=1082736",
-     "error": null,
-     "records": [
-      {
-       "num": "39523093Y",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=1082736&ecbin=39523093Y",
-       "date": "2023-11-02",
-       "status": "RESOLVE",
-       "severity": "CLASS - 2",
-       "imposed": 5000.0,
-       "paid": 0.0,
-       "balance": 5000.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "DEFAULT",
-       "hearing_date": "2024-01-11",
-       "flags": [
-        "BALANCE OVERDUE"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2351,59 +1841,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 167,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=4433860",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 74,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=4433860&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 1,
-     "total": 91,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=4433860",
-     "error": null,
-     "records": [
-      {
-       "num": "35365100R",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=4433860&ecbin=35365100R",
-       "date": "2018-10-04",
-       "status": "RESOLVE",
-       "severity": "CLASS - 1",
-       "imposed": 3125.0,
-       "paid": 0.0,
-       "balance": 3125.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "IN VIOLATION",
-       "hearing_date": "2019-02-12",
-       "flags": [
-        "BALANCE OVERDUE"
-       ]
-      },
-      {
-       "num": "39173626K",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=4433860&ecbin=39173626K",
-       "date": "2026-01-13",
-       "status": "ACTIVE",
-       "severity": "CLASS - 3",
-       "imposed": 200.0,
-       "paid": 200.0,
-       "balance": 0.0,
-       "balance_known": true,
-       "overdue": false,
-       "hearing_status": "IN VIOLATION",
-       "hearing_date": "2026-06-09",
-       "flags": [
-        "OPEN"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2416,24 +1869,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 195,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=4433858",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 83,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=4433858&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 88,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=4433858",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2446,42 +1897,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 214,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=4433859",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 91,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=4433859&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 0,
-     "total": 114,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=4433859",
-     "error": null,
-     "records": [
-      {
-       "num": "37010785Z",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=4433859&ecbin=37010785Z",
-       "date": "2018-05-18",
-       "status": "RESOLVE",
-       "severity": "CLASS - 2",
-       "imposed": 1250.0,
-       "paid": 0.0,
-       "balance": 1250.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "IN VIOLATION",
-       "hearing_date": "2018-10-17",
-       "flags": [
-        "BALANCE OVERDUE"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   },
@@ -2494,43 +1925,22 @@
    "error": null,
    "sections": {
     "complaints": {
-     "open": 0,
-     "total": 18,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ComplaintsByAddressServlet?requestid=1&allbin=4075227",
-     "error": null,
-     "records": []
+     "error": "Open Data request failed: eabe-havv (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/eabe-havv.json?%24select="
     },
     "dob_violations": {
-     "open": 0,
-     "total": 35,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ActionsByLocationServlet?requestid=1&allbin=4075227&allinquirytype=BXS4OCV3&stypeocv3=V",
-     "error": null
+     "error": "Open Data request failed: 3h2n-5cm9 (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/3h2n-5cm9.json?%24select="
     },
     "ecb_violations": {
-     "open": 1,
-     "total": 8,
+     "open": null,
+     "total": null,
      "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByLocationServlet?requestid=1&allbin=4075227",
-     "error": null,
-     "records": [
-      {
-       "num": "39199955R",
-       "url": "https://a810-bisweb.nyc.gov/bisweb/ECBQueryByNumberServlet?requestid=1&allbin=4075227&ecbin=39199955R",
-       "date": "2026-08-10",
-       "status": "ACTIVE",
-       "severity": "CLASS - 2",
-       "imposed": 3125.0,
-       "paid": 0.0,
-       "balance": 3125.0,
-       "balance_known": true,
-       "overdue": true,
-       "hearing_status": "DEFAULT",
-       "hearing_date": "2026-10-20",
-       "flags": [
-        "OPEN",
-        "BALANCE OVERDUE"
-       ]
-      }
-     ]
+     "error": "Open Data request failed: 6bgk-3dad (503 Server Error: Service Temporarily Unavailable for url: https://data.cityofnewyork.us/resource/6bgk-3dad.json?%24select="
     }
    }
   }
@@ -92228,6 +91638,356 @@
      "complaints": 0,
      "dob_violations": 0,
      "ecb_violations": 1
+    }
+   }
+  },
+  {
+   "t": "2026-12-19T23:53:45+00:00",
+   "counts": {
+    "1|601|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|8|peter cooper road": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|541|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|10|stuyvesant oval": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|4|stuyvesant oval": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|655|east 14th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|625|east 14th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|645|east 14th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|271|avenue c": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|531|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|6|peter cooper road": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|5|peter cooper road": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|281|avenue c": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|309|avenue c": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|277|avenue c": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|272|first avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|300|first avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|280|first avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|511|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|4|peter cooper road": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|441|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|2|peter cooper road": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|16|stuyvesant oval": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|20|stuyvesant oval": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|620|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|628|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|315|avenue c": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|431|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|350|first avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|360|first avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|370|first avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|5|stuyvesant oval": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|1|stuyvesant oval": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|240|east 14th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|455|east 14th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|445|east 14th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|270|first avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|390|first avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|420|east 23rd street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|440|east 23rd street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|3|peter cooper road": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|515|east 14th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|545|east 14th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|525|east 14th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|520|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|526|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|540|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|510|east 23rd street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|530|east 23rd street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|7|peter cooper road": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|11|stuyvesant oval": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|19|stuyvesant oval": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|400|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|440|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|450|east 20th street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|310|first avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|8|spruce street": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|460|2 avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|470|2 avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|480|2 avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|484|2 avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|490|2 avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|500|2 avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|510|2 avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "1|520|2 avenue": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "4|104-20|queens boulevard": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "4|104-40|queens boulevard": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "4|104-60|queens boulevard": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
+    },
+    "4|104-70|queens boulevard": {
+     "complaints": null,
+     "dob_violations": null,
+     "ecb_violations": null
     }
    }
   }
