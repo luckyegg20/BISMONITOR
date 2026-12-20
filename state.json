@@ -102,10 +102,8 @@
   "ecb_violations": 0
  },
  "1|315|avenue c": {
-  "complaint_ids": [
-   "1742517"
-  ],
-  "complaints": 1,
+  "complaint_ids": [],
+  "complaints": 0,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -143,10 +141,9 @@
   "complaint_ids": [
    "1745108",
    "1744797",
-   "1742990",
-   "1742498"
+   "1742990"
   ],
-  "complaints": 4,
+  "complaints": 3,
   "dob_violations": 0,
   "ecb_violations": 0
  },
@@ -209,10 +206,9 @@
    "1743251",
    "1742748",
    "1742702",
-   "1742631",
-   "1742522"
+   "1742631"
   ],
-  "complaints": 9,
+  "complaints": 8,
   "dob_violations": 0,
   "ecb_violations": 0
  },
