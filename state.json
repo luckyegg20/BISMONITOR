@@ -412,8 +412,10 @@
   "ecb_violations": 2
  },
  "4|104-20|queens boulevard": {
-  "complaint_ids": [],
-  "complaints": 0,
+  "complaint_ids": [
+   "4A62806"
+  ],
+  "complaints": 1,
   "dob_violations": 0,
   "ecb_violations": 1
  },
