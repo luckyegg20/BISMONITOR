@@ -312,7 +312,7 @@
   "complaint_ids": [],
   "complaints": 0,
   "dob_violations": 0,
-  "ecb_violations": 2
+  "ecb_violations": 1
  },
  "1|531|east 20th street": {
   "complaint_ids": [],
@@ -416,7 +416,7 @@
   ],
   "complaints": 1,
   "dob_violations": 0,
-  "ecb_violations": 1
+  "ecb_violations": 2
  },
  "4|104-40|queens boulevard": {
   "complaint_ids": [
