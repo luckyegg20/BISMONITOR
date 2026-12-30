@@ -405,8 +405,10 @@
   "ecb_violations": 0
  },
  "1|8|spruce street": {
-  "complaint_ids": [],
-  "complaints": 0,
+  "complaint_ids": [
+   "1745902"
+  ],
+  "complaints": 1,
   "dob_violations": 0,
   "ecb_violations": 2
  },
