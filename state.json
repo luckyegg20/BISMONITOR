@@ -202,19 +202,17 @@
   "complaint_ids": [
    "1744324",
    "1744195",
-   "1743517",
-   "1743424"
+   "1743517"
   ],
-  "complaints": 4,
+  "complaints": 3,
   "dob_violations": 0,
   "ecb_violations": 0
  },
  "1|470|2 avenue": {
   "complaint_ids": [
-   "1743756",
-   "1743321"
+   "1743756"
   ],
-  "complaints": 2,
+  "complaints": 1,
   "dob_violations": 0,
   "ecb_violations": 0
  },
