@@ -54,8 +54,11 @@
   "ecb_violations": 0
  },
  "1|272|first avenue": {
-  "complaint_ids": [],
-  "complaints": 0,
+  "complaint_ids": [
+   "1746122",
+   "1746121"
+  ],
+  "complaints": 2,
   "dob_violations": 0,
   "ecb_violations": 0
  },
